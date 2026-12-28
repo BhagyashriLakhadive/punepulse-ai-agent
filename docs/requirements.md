@@ -195,4 +195,3 @@ Excluded:
 \- Free API and hosting quotas
 
 \- External event data availability and completeness
-
